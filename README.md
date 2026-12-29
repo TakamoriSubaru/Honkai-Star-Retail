@@ -1,96 +1,39 @@
 # Honkai Star Retail
 
-A mobile marketplace application inspired by Honkai Star Rail, developed for Mobile Hybrid Lab.
+A full-stack mobile shop for Honkai: Star Rail themed merchandise, built with Flutter and Node.js.
+
+<img src="Screenshot/Screenshot%202026-06-08%20224602.png" alt="App screenshot" width="280">
 
 ## Features
 
-### Authentication
-- User Registration
-- User Login
-- JWT Authentication
-- Google OAuth Login
+- Register, log in, and a simulated Google login
+- Browse and search products, buy them and see past purchases
+- Stock is checked and updated with each purchase
+- Admins can add, edit and delete products and upload images
 
-### Product Management
-- Browse Products
-- Search Products
-- View Product Details
-- Product Images
-- Stock Management
+## Tech stack
 
-### Transactions
-- Purchase Products
-- Transaction History
-- Purchase Validation
+Flutter, Node.js, Express 5, MySQL, JWT, bcrypt, Multer
 
-### Roles
-- User
-- Admin
+## Technical highlights
 
-## Tech Stack
+- **Safe purchases.** Stock and order are saved in one database transaction, and undone together on failure: [`transactionRoutes.js`](Backend/routes/transactionRoutes.js)
+- **Roles.** Middleware checks the token and role before admin actions: [`authMiddleware.js`](Backend/middleware/authMiddleware.js), [`roleMiddleware.js`](Backend/middleware/roleMiddleware.js)
 
-### Frontend
-- Flutter 3.44.1
-- Dart
+## How to run
 
-### Backend
-- Node.js
-- Express.js
-- JWT
-- Multer
+1. Create a MySQL database and import `honkai_star_retail_db.sql`.
+2. In `Backend`, copy `.env.example` to `.env` and fill in your own values.
+3. Run `npm install`, then `node server.js`.
+4. In `Frontend`, run `flutter pub get`, then `flutter run` on an Android emulator.
 
-### Database
-- MySQL (XAMPP)
+To get an admin account, register in the app and set that user's `role` to `admin` in the `users` table.
 
-## Project Structure
+## Limitations
 
-```
-MobileHybridLab-Kelompok 3
-│
-├── backend
-├── frontend
-├── screenshot
-├── honkai_star_retail_db.sql
-├── honkai_star_retail_db.csv
-└── documentation.docx
-```
+This is a course project. The Google login is simulated and does not verify the user, so don't host it publicly.
 
-## API Endpoints
+## Team
 
-### Authentication
-POST /api/register
-
-POST /api/login
-
-POST /api/oauth
-
-### Resources
-GET /api/resources
-
-GET /api/resources/:id
-
-POST /api/resources
-
-PUT /api/resources/:id
-
-DELETE /api/resources/:id
-
-POST /api/resources/upload
-
-### Transactions
-POST /api/transactions/buy
-
-GET /api/transactions
-
-GET /api/transactions/all
-
-## Database
-
-Tables:
-- users
-- resources
-- transactions
-
-## Authors
-
-Mobile Hybrid Lab Group 3
-BINUS University
+Darryl Arief Tananjaya, Jocelyn Tania Harjanto. Mobile Hybrid Lab, BINUS University.
+<!-- My contributions: add your parts here -->

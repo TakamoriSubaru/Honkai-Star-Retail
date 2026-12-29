@@ -79,13 +79,7 @@ CREATE TABLE `transactions` (
 -- Dumping data for table `transactions`
 --
 
-INSERT INTO `transactions` (`id`, `user_id`, `resource_id`, `quantity`, `total_price`, `created_at`) VALUES
-(1, 8, 1, 3, 30, '2026-05-21 05:36:16'),
-(2, 14, 1, 1, 10, '2026-06-08 13:02:30'),
-(3, 23, 16, 2, 90, '2026-06-08 15:38:07'),
-(4, 24, 1, 1, 10, '2026-06-08 15:47:18'),
-(5, 24, 2, 1, 3, '2026-06-08 15:47:20'),
-(6, 24, 3, 1, 28, '2026-06-08 15:47:23');
+-- Sample rows removed: create accounts through the app.
 
 -- --------------------------------------------------------
 
@@ -106,26 +100,7 @@ CREATE TABLE `users` (
 -- Dumping data for table `users`
 --
 
-INSERT INTO `users` (`id`, `name`, `email`, `password`, `role`, `created_at`) VALUES
-(6, 'Darryl', 'darryl@mail.com', '$2b$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC02pfyf5/5aGPRHyHXW', 'admin', '2026-05-19 07:51:15'),
-(7, 'Darryl Google Account', 'darryl.google@gmail.com', '$2b$10$1edp3G/FL.tBTq5F.uuvb.FNT32G/A0N5JPDe3113W2gC/7jZXTPW', 'user', '2026-05-19 07:52:12'),
-(8, 'Admin', 'admin2@mail.com', '$2b$10$qsgCHOVPwfFh9iykas2ate8FEDP21I8AMqaA1ZsLVjhuoUAugnLUW', 'admin', '2026-05-21 05:32:50'),
-(9, 'New Google User', 'newuser@gmail.com', '$2b$10$5rKmdXb7Buen2308T0ihiuvfCV.e/K4FTh5wxAgVkjWubtedyYA0C', 'user', '2026-05-21 05:40:52'),
-(10, 'Admin', 'admin@mail.com', '$2b$10$pl8K0fI/i1z8ZQpXeh4HDe1ge8ekSabo/OZnadXKaa/GpmcQTm0JS', 'admin', '2026-05-26 06:50:36'),
-(11, 'darryl arief tananjaya', 'darryltananjaya9@gmail.com', '$2b$10$SfUlvnbxIdQCwIDTAE4JH.Q7uKhNE5OympM1WfAiU/NslWmtur.e6', 'user', '2026-06-07 14:36:38'),
-(12, 'Google User 87156', 'googleuser87156@gmail.com', '$2b$10$BUstsqcCKZHTwOzKBfGWXe95uF28Vm2CrA.czQsphQ7lG4IERxKHS', 'user', '2026-06-07 14:48:30'),
-(13, 'Google User 48750', 'googleuser48750@gmail.com', '$2b$10$Zp84Xmt7kWzTpSPffbG5qenrGmAzA0SWDKMX2/yv4uMRGWktlwQuG', 'user', '2026-06-08 13:02:06'),
-(14, 'Google User 81201', 'googleuser81201@gmail.com', '$2b$10$SEaJ5EmC1NaeS418RvPw3ejKUfReFCYNj9Ww9RcXFORDCu6.VKbvq', 'user', '2026-06-08 13:02:25'),
-(15, 'Google User 21993', 'googleuser21993@gmail.com', '$2b$10$mtnhFx1yBqaNCP/6FBhN3OMTulnrZZMJJafavfQWyhhlFiFw8ebk.', 'user', '2026-06-08 14:33:06'),
-(16, 'Google User 90291', 'googleuser90291@gmail.com', '$2b$10$R2/zkkWKv0APpRC5/AzjsOarZiZUeQcVRUKUziE.fqwEVg1wEWkQi', 'user', '2026-06-08 14:38:12'),
-(17, 'Google User 23263', 'googleuser23263@gmail.com', '$2b$10$9PqYx1h7MjHeifb4XXkWRuviojk0lAPNMGk10K2m3uwsXVOEdZ.EC', 'user', '2026-06-08 14:40:28'),
-(18, 'Google User 1655', 'googleuser1655@gmail.com', '$2b$10$ssCBpmm7EL6AOHYfIpVq7upuoMtXJdVyhbhRQhvSrxTeLYU145Nlu', 'user', '2026-06-08 14:43:02'),
-(19, 'Google User 19321', 'googleuser19321@gmail.com', '$2b$10$EyogQlsQFqV.EpLKQISDROgDioyxIUWozz1uVojz1gSwdDYw.pqTW', 'user', '2026-06-08 14:44:35'),
-(20, 'Google User 74060', 'googleuser74060@gmail.com', '$2b$10$Lkh8JY6NF/VqaS//FN1IteUMHQSj51JkJREJruuShDaPRSYA7ORrS', 'user', '2026-06-08 14:52:24'),
-(21, 'Google User 4748', 'googleuser4748@gmail.com', '$2b$10$VQQQfWfbCDzlYWU9RzBlqO4y8Lw0HCS3I0Dhf5unoNTcMX9ysZqym', 'user', '2026-06-08 15:08:33'),
-(22, 'Google User 48483', 'googleuser48483@gmail.com', '$2b$10$tmupfc.k2kI.Vz4jaGNmpO30PZiT5Hgz3pgcUuDytGfpBJcrPYu7K', 'user', '2026-06-08 15:33:18'),
-(23, 'Google User 28572', 'googleuser28572@gmail.com', '$2b$10$YDZ8avohdEBXiONSaP3.U.W44fUZQ9u4mO.jdrVbX0aqI3lUC2I6u', 'user', '2026-06-08 15:37:51'),
-(24, 'Google User 97182', 'googleuser97182@gmail.com', '$2b$10$ENfToTpkLQGi9rBYoezmQ..jSFXuDidZfaxav7lzH6e3bm8fZqaPu', 'user', '2026-06-08 15:45:57');
+-- Sample rows removed: create accounts through the app.
 
 --
 -- Indexes for dumped tables
